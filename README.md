@@ -9,6 +9,7 @@ This Are All my DSA problems
 | [0014-longest-common-prefix](https://github.com/malipurva2006-gif/DSA/tree/master/0014-longest-common-prefix) |
 | [0088-merge-sorted-array](https://github.com/malipurva2006-gif/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/malipurva2006-gif/DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/malipurva2006-gif/DSA/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/malipurva2006-gif/DSA/tree/master/0724-find-pivot-index) |
 ## String
@@ -49,17 +50,20 @@ This Are All my DSA problems
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/malipurva2006-gif/DSA/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/malipurva2006-gif/DSA/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/malipurva2006-gif/DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/malipurva2006-gif/DSA/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/malipurva2006-gif/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Binary Search
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/malipurva2006-gif/DSA/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 ## Newton's Method
 |  |
 | ------- |
@@ -72,6 +76,7 @@ This Are All my DSA problems
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/malipurva2006-gif/DSA/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 ## Recursion
 |  |
 | ------- |
@@ -80,4 +85,8 @@ This Are All my DSA problems
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/malipurva2006-gif/DSA/tree/master/0020-valid-parentheses) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
