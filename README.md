@@ -9,6 +9,7 @@ This Are All my DSA problems
 | [0014-longest-common-prefix](https://github.com/malipurva2006-gif/DSA/tree/master/0014-longest-common-prefix) |
 | [0088-merge-sorted-array](https://github.com/malipurva2006-gif/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/malipurva2006-gif/DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/malipurva2006-gif/DSA/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/malipurva2006-gif/DSA/tree/master/0724-find-pivot-index) |
 ## String
 |  |
@@ -27,6 +28,7 @@ This Are All my DSA problems
 | ------- |
 | [0088-merge-sorted-array](https://github.com/malipurva2006-gif/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/malipurva2006-gif/DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/malipurva2006-gif/DSA/tree/master/0283-move-zeroes) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/malipurva2006-gif/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0844-backspace-string-compare](https://github.com/malipurva2006-gif/DSA/tree/master/0844-backspace-string-compare) |
 ## Prefix Sum
