@@ -8,6 +8,7 @@ This Are All my DSA problems
 | ------- |
 | [0014-longest-common-prefix](https://github.com/malipurva2006-gif/DSA/tree/master/0014-longest-common-prefix) |
 | [0088-merge-sorted-array](https://github.com/malipurva2006-gif/DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/malipurva2006-gif/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/malipurva2006-gif/DSA/tree/master/0283-move-zeroes) |
@@ -50,6 +51,7 @@ This Are All my DSA problems
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/malipurva2006-gif/DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -89,5 +91,18 @@ This Are All my DSA problems
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
