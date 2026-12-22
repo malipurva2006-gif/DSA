@@ -30,6 +30,7 @@ This Are All my DSA problems
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/malipurva2006-gif/DSA/tree/master/0088-merge-sorted-array) |
+| [0160-intersection-of-two-linked-lists](https://github.com/malipurva2006-gif/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/malipurva2006-gif/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/malipurva2006-gif/DSA/tree/master/0283-move-zeroes) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/malipurva2006-gif/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -75,6 +76,7 @@ This Are All my DSA problems
 ## Linked List
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/malipurva2006-gif/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0237-delete-node-in-a-linked-list](https://github.com/malipurva2006-gif/DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/malipurva2006-gif/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Bit Manipulation
@@ -93,6 +95,7 @@ This Are All my DSA problems
 ## Hash Table
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/malipurva2006-gif/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/malipurva2006-gif/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
