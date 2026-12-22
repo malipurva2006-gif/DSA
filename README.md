@@ -10,6 +10,7 @@ This Are All my DSA problems
 | [0088-merge-sorted-array](https://github.com/malipurva2006-gif/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/malipurva2006-gif/DSA/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/malipurva2006-gif/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/malipurva2006-gif/DSA/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/malipurva2006-gif/DSA/tree/master/0724-find-pivot-index) |
@@ -52,6 +53,7 @@ This Are All my DSA problems
 | ------- |
 | [0088-merge-sorted-array](https://github.com/malipurva2006-gif/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/malipurva2006-gif/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -92,6 +94,7 @@ This Are All my DSA problems
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/malipurva2006-gif/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
@@ -101,8 +104,10 @@ This Are All my DSA problems
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/malipurva2006-gif/DSA/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/malipurva2006-gif/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
