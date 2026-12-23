@@ -8,6 +8,7 @@ This Are All my DSA problems
 | ------- |
 | [0014-longest-common-prefix](https://github.com/malipurva2006-gif/DSA/tree/master/0014-longest-common-prefix) |
 | [0088-merge-sorted-array](https://github.com/malipurva2006-gif/DSA/tree/master/0088-merge-sorted-array) |
+| [0162-find-peak-element](https://github.com/malipurva2006-gif/DSA/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/malipurva2006-gif/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/malipurva2006-gif/DSA/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/malipurva2006-gif/DSA/tree/master/0229-majority-element-ii) |
@@ -68,6 +69,7 @@ This Are All my DSA problems
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/malipurva2006-gif/DSA/tree/master/0069-sqrtx) |
+| [0162-find-peak-element](https://github.com/malipurva2006-gif/DSA/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/malipurva2006-gif/DSA/tree/master/0268-missing-number) |
 ## Newton's Method
 |  |
