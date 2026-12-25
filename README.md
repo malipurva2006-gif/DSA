@@ -126,4 +126,8 @@ This Are All my DSA problems
 | ------- |
 | [0141-linked-list-cycle](https://github.com/malipurva2006-gif/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/malipurva2006-gif/DSA/tree/master/0142-linked-list-cycle-ii) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/malipurva2006-gif/DSA/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
