@@ -20,6 +20,7 @@ This Are All my DSA problems
 | ------- |
 | [0014-longest-common-prefix](https://github.com/malipurva2006-gif/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/malipurva2006-gif/DSA/tree/master/0020-valid-parentheses) |
+| [0392-is-subsequence](https://github.com/malipurva2006-gif/DSA/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/malipurva2006-gif/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0657-robot-return-to-origin](https://github.com/malipurva2006-gif/DSA/tree/master/0657-robot-return-to-origin) |
 | [0844-backspace-string-compare](https://github.com/malipurva2006-gif/DSA/tree/master/0844-backspace-string-compare) |
@@ -36,6 +37,7 @@ This Are All my DSA problems
 | [0160-intersection-of-two-linked-lists](https://github.com/malipurva2006-gif/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/malipurva2006-gif/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/malipurva2006-gif/DSA/tree/master/0283-move-zeroes) |
+| [0392-is-subsequence](https://github.com/malipurva2006-gif/DSA/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/malipurva2006-gif/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0844-backspace-string-compare](https://github.com/malipurva2006-gif/DSA/tree/master/0844-backspace-string-compare) |
 ## Prefix Sum
@@ -130,4 +132,8 @@ This Are All my DSA problems
 |  |
 | ------- |
 | [0584-find-customer-referee](https://github.com/malipurva2006-gif/DSA/tree/master/0584-find-customer-referee) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/malipurva2006-gif/DSA/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
