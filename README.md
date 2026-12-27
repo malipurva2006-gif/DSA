@@ -132,6 +132,7 @@ This Are All my DSA problems
 |  |
 | ------- |
 | [0584-find-customer-referee](https://github.com/malipurva2006-gif/DSA/tree/master/0584-find-customer-referee) |
+| [1148-article-views-i](https://github.com/malipurva2006-gif/DSA/tree/master/1148-article-views-i) |
 ## Dynamic Programming
 |  |
 | ------- |
